@@ -1,1 +1,22 @@
+# Cerberus Shell Configuration
+# Author: Sudeepa Wanigarathna
 
+verbose: false
+dry_run: false
+background: false
+
+network:
+  target_ip: "192.168.8.xxx" # your ip
+  target_port: 4444          # your port
+  retry_delay: 5
+  heartbeat_interval: 10
+
+security:
+  skip_auth: false
+
+persistence:
+  enabled: false
+  methods:
+    - cron
+    - systemd
+    - rclocal
