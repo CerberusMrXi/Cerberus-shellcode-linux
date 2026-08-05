@@ -47,6 +47,8 @@
 ---
 
 ## 📖 Overview
+<br>
+<img width="1709" height="871" alt="c shell" src="https://github.com/user-attachments/assets/533d4735-77a7-49e8-8f21-092cfdecf90b" /><br><br>
 
 **Cerberus Shell** is a professional-grade, ultra-stable reverse shell framework engineered for authorized security assessments and penetration testing workflows. Implemented in modern **C++17** with zero external dependencies, it delivers enterprise-level reliability out of the box.
 
